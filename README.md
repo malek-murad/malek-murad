@@ -1,31 +1,32 @@
-Hi there 👋 I'm Malek!
+## 👋 Hi, I'm Malek 
 
-💻 Java Developer | Lifelong Learner | Tech Enthusiast
+**Java Backend Developer** | **Continuous Learner**
 
-About Me
+I am a self-motivated and results-driven software engineer with hands-on experience developing high-quality, stable and mission-critical systems. Specializing in Java technologies, I also possess an extensive knowledge in web development both stacks front-end and back-end and I hold a bachelor's degree in Computer Science.
 
-I'm a passionate Java developer with a keen interest in building robust and scalable applications. My journey in tech is driven by an insatiable curiosity and a desire to constantly explore and master new technologies. I thrive on challenges that push me to learn and grow, always looking for the next exciting concept to dive into.
+---
 
-🌱 My Current Learning & Exploration Focus
+## 🛠️ Toolkit
 
-🛠️ My Toolkit
+| Area | Technologies |
+| :--- | :--- |
+| **Languages & Web** | Java SE, Java EE, JavaScript, HTML, CSS |
+| **Frameworks & Persistence** | Spring, Spring Boot, Hibernate & JPA, JDBC, JSF, PrimeFaces |
+| **Testing** | JUnit |
+| **Databases & Querying** | Oracle, Microsoft SQL Server, MySQL, SQL, PL/SQL |
+| **Messaging & Integration** | Apache Kafka, IBM MQ, JMS |
+| **Architecture & Design** | Microservices, Event-Driven Architecture, RESTful APIs, OOP, Design Patterns, UML, Flowcharts |
+| **Servers & Build** | Apache Tomcat, Apache Maven |
+| **Version Control** | Git, GitHub, GitLab |
+| **IDEs & Tooling** | IntelliJ IDEA, Eclipse, Visual Studio Code, SQL Developer, DBeaver Community, Postman, Swagger |
+| **Modeling & Docs** | Visual Paradigm, Draw.io, Confluence |
+| **Collaboration & Delivery** | Jira, Trello, MS Teams, Slack |
+| **Operating Systems** | Linux, Windows |
 
-A glance at the technologies and tools I commonly use or have experience with.
+---
 
-Languages:
+## 🤝 Connect
 
-Frameworks & Libraries:
+Open to backend engineering roles.
 
-Databases:
-
-Tools & Platforms:
-
-🚀 Projects That Showcase My Learning
-
-Here are a few projects where I've applied and explored new technologies. Feel free to explore their repositories for more details!
-
-🤝 Let's Connect!
-
-I'm always open to discussing new technologies, collaborating on interesting projects, or sharing insights.
-
-LinkedIn: https://www.linkedin.com/in/malek-murad/
+- **LinkedIn:** [linkedin.com/in/malek-murad](https://www.linkedin.com/in/malek-murad/)

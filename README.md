@@ -30,3 +30,4 @@ I am a self-motivated and results-driven software engineer with hands-on experie
 Open to backend engineering roles.
 
 - **LinkedIn:** [linkedin.com/in/malek-murad](https://www.linkedin.com/in/malek-murad/)
+- **Website:** [https://malekmurad.netlify.app/](https://malekmurad.netlify.app/)
